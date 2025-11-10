@@ -1,0 +1,10 @@
+curl -F "file=@/path/to/image.jpg" http://localhost:8080/predict
+
+Sample outputs:
+curl -X POST \
+  -F "file=@*.jpeg" http://*:32764/predict
+
+{"cached":false,"latency_ms":688.7163909996161,"topk":[{"label":"kit fox","prob":0.7353013753890991},{"label":"Chihuahua","prob":0.18258902430534363},{"label":"grey fox","prob":0.03442889824509621},{"label":"red fox","prob":0.01470754761248827},{"label":"Ibizan hound","prob":0.004965656436979771}]}
+
+curl -X POST   -F "file=@/*.jpeg" http://*:32764/predict
+{"cached":false,"latency_ms":365.7483939969097,"topk":[{"label":"leopard","prob":0.8064635992050171},{"label":"jaguar","prob":0.19273564219474792},{"label":"snow leopard","prob":0.0004539384972304106},{"label":"cheetah","prob":0.00020010767912026495},{"label":"lynx","prob":4.51238447567448e-05}]}

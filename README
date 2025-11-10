@@ -1,0 +1,9 @@
+# ML Deployment (PyTorch + Flask + Redis)
+A lightweight end-to-end deployment setup using Flask and PyTorch for inference,
+Redis for caching, Docker for containerization, and Kubernetes for
+orchestration.
+## Local Run (Docker Compose)
+```bash
+cd ml-deploy
+docker compose up --build
+# Visit: http://localhost:8080/health
